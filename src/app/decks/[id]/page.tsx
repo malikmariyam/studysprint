@@ -3,6 +3,9 @@ import { notFound } from 'next/navigation'
 import { getDeck } from '@/lib/actions/decks'
 import { getCards } from '@/lib/actions/cards'
 
+// Disable static prerendering - fetch data at runtime
+export const dynamic = 'force-dynamic'
+
 interface DeckPageProps {
   params: Promise<{ id: string }>
 }

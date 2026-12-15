@@ -1,6 +1,9 @@
 import Link from 'next/link'
 import { getDecks } from '@/lib/actions/decks'
 
+// Disable static prerendering - fetch data at runtime
+export const dynamic = 'force-dynamic'
+
 export default async function Home() {
   const decks = await getDecks()
 
